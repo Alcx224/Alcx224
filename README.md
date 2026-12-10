@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Alvaro</h1>
 <h3 align="center">🐢</h3>
 
-- 🔭 I’m currently working on [Proprietary BI Dashboard for Kitches](https://platiocore.com/)
+- 🔭 I’m currently working on my personal and general purpose API.
 
 - 🌱 I’m currently learning **NextJS, Kotlin MultiPlatform, Rust.**
 
